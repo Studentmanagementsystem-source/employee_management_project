@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+
+jwt:
+  secret: replace_this_secret_change_it
